@@ -39,6 +39,12 @@ It has two arguments:
 - `String tech`: The internal name of the technology to add more items to.
 - `IIngredient[] item`: The list of items which will also get unlocked upon researching the technology.
 
+### Clearing Items
+You can clear all items of an existing technology using the `mods.ftgu.Technology.clearItems` command.
+
+It has one argument:
+- `String tech`: The internal name of the technology to clear all items from.
+
 ## Idea Recipes
 ### Adding
 You can add idea recipes using the `mods.ftgu.Idea.addIdea` command.
