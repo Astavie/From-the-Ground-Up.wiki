@@ -6,7 +6,7 @@ It has one argument:
 - `String name`: The internal name of the new page.
 
 ### Removing
-You can remove existing pages using the `mods.ftgu.Page.removePage` command. This will also remove all Technologies inside (since 1.1.6)
+You can remove existing pages using the `mods.ftgu.Page.removePage` command. This will also remove all Technologies inside since version 1.1.5.
 
 It has one argument:
 - `String name`: The internal name of the page which will be removed.
@@ -39,8 +39,8 @@ It has two arguments:
 - `String tech`: The internal name of the technology to add more items to.
 - `IIngredient[] item`: The list of items which will also get unlocked upon researching the technology.
 
-### Clearing Items (since 1.1.6)
-You can clear all items of an existing technology using the `mods.ftgu.Technology.clearItems` command.
+### Clearing Items
+This command was added in 1.1.5. You can clear all items of an existing technology using `mods.ftgu.Technology.clearItems`.
 
 It has one argument:
 - `String tech`: The internal name of the technology to clear all items from.
