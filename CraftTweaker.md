@@ -1,4 +1,4 @@
-FTGU adds CraftTweaker support for Minecraft 1.10 and 1.11, for 1.12 and onwards you have to create custom technologies using [[JSON files|JSON]].
+FTGU adds CraftTweaker support for Minecraft 1.10 and 1.11. For 1.12 and onwards you have to create custom technologies using [[JSON files|JSON]].
 
 ## Pages
 ### Adding
