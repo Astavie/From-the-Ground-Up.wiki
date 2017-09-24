@@ -1,5 +1,5 @@
 [[Home]]
 
 1. Custom Technologies
-- ~~[[CraftTweaker]]~~
+- [[CraftTweaker]]
 - JSON Files
