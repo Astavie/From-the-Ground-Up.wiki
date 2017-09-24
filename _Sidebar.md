@@ -2,4 +2,4 @@
 
 1. Custom Technologies
 - [[CraftTweaker]]
-- JSON Files
+- [[JSON]]
