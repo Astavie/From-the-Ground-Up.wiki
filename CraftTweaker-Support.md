@@ -1,3 +1,5 @@
+FTGU adds CraftTweaker support in versions 1.1.x, versions 1.2 and onwards will allow you to create custom technologies using JSON files.
+
 ## Pages
 ### Adding
 You can add pages using the `mods.ftgu.Page.addPage` command.
