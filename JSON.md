@@ -129,12 +129,12 @@ Key | Type | Description
     "C": {
       // Item 3
       // ...
-      "hint": "text"
+      "hint": "text",
       "decipher": {
         "block": "minecraft:dirt", // Required if no location
         "state": { // Optional
           "key": "value"
-        }
+        },
         "location": { // Required if no block
           // Location data
         }
