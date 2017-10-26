@@ -156,7 +156,7 @@ immersiveengineering:multiblock | A multiblock from Immersive Engineering (item 
 Of course, other mods can add other item types (like immersiveengineering:fluid, added by IE).
 
 #### forge:ore_dict
-```
+```javascript
 {
   "type": "forge:ore_dict",
   "ore": "ingotIron"
@@ -164,7 +164,7 @@ Of course, other mods can add other item types (like immersiveengineering:fluid,
 ```
 
 #### immersiveengineering:multiblock
-```
+```javascript
 {
   "type": "immersiveengineering:multiblock",
   "multiblock": "IE:CokeOven",
