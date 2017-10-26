@@ -151,7 +151,7 @@ Type | Description
 --- | ---
 minecraft:item | The item type provided by vanilla Minecraft
 forge:ore_dict | An oredictionary entry
-immersiveengineering:multiblock | A multiblock from Immersive Engineering (item type added by FTGU)<br>Should only be used in the `unlock` object
+immersiveengineering:multiblock | A multiblock from Immersive Engineering (item type added by FTGU)<br>Should only be used in the `unlock` array
 
 Of course, other mods can add other item types (like immersiveengineering:fluid, added by IE).
 
