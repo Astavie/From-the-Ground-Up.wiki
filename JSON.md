@@ -143,3 +143,33 @@ Key | Type | Description
   }
 }
 ```
+
+## Item Types
+With forge, [item objects](https://minecraft.gamepedia.com/Advancements/Conditions/item) are of multiple types. These include:
+
+Type | Description
+--- | ---
+minecraft:item | The item type provided by vanilla Minecraft
+forge:ore_dict | An oredictionary entry
+immersiveengineering:multiblock | A multiblock from Immersive Engineering (item type added by FTGU)<br>Should only be used in the `unlock` object
+
+Of course, other mods can add other item types (like immersiveengineering:fluid, added by IE).
+
+#### forge:ore_dict
+```
+{
+  "type": "forge:ore_dict",
+  "ore": "ingotIron"
+}
+```
+
+#### immersiveengineering:multiblock
+```
+{
+  "type": "immersiveengineering:multiblock",
+  "multiblock": "IE:CokeOven",
+  "item": "immersiveengineering:stone_device",
+  "data": 0
+}
+```
+Apart from the multiblock, you will also have to specify which item will be used as the icon. This is then structured as a vanilla item type.
