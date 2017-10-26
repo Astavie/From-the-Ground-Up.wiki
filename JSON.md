@@ -1,4 +1,4 @@
-This only applies for Minecraft 1.12 and higher. For adding technologies before 1.12, see the [[CraftTweaker support|CraftTweaker]] page. If you don't know how JSON files are structured, you can look at the [Wikipedia article](https://en.wikipedia.org/wiki/JSON#Data_types.2C_syntax_and_example) about it.
+This only applies for Minecraft 1.12 and above. For adding technologies before 1.12, see the [[CraftTweaker support|CraftTweaker]] page. If you don't know how JSON files are structured, you can look at the [Wikipedia article](https://en.wikipedia.org/wiki/JSON#Data_types.2C_syntax_and_example) about it.
 
 ## Folder structure
 In FTGU, each technology has its own unique id. This id is built from three parts: `domain:tree/name`.
