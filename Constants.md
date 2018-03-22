@@ -1,6 +1,6 @@
 # Constants
 
-FTGU allows the user to create constants for their custom technology. A constant is a list of items which can be given a name and used with a technology JSON using the prefix `#`. 
+FTGU allows the user to create constants for their custom technologies. A constant is a list of items which can be given a name and used with a technology JSON file using the prefix `#`.
 
 ## Constant JSON file
 
@@ -17,10 +17,10 @@ To create a JSON file you **MUST** name it `_constants.json` or it will not work
 
 ## Creation of a Constant
 
-```
+```javascript
 [
   {
-    "ingredient": [
+    "ingredient": [ // A list of items
       {
         "item": "minecraft:stone_slab",
 	"data": 3
@@ -37,13 +37,13 @@ To create a JSON file you **MUST** name it `_constants.json` or it will not work
 	"data": 1
       }
     ],
-    "name": "cobble"
+    "name": "cobble" // The name of the constant
   }
 ]
 ```
 ## Usage
 
-You can use the constant in any JSON file as long as it follows the folder structure and is **of the same domain**.
+You can use the constant in any technology file as long it is inside the same domain folder.
 
 ```
 {
@@ -51,4 +51,4 @@ You can use the constant in any JSON file as long as it follows the folder struc
 }
 ```
 
-For a large constant file as a reference take a look [here](https://github.com/Astavie/From-the-Ground-Up/tree/1.12/src/main/resources/assets/ftgumod/technologies). **Don't get confused that my folder is inside technologies. Technologies is the domain for the mod. Your domain is here: `technologies/**domain**/tab/tech.json`**
+For a large constant file as a reference take a look [here](https://github.com/Astavie/From-the-Ground-Up/tree/1.12/src/main/resources/assets/ftgumod/technologies). **In this case _constants.json is inside the technologies folder. This is because inside mod .jar files domain and technologies are flipped. This will also become the norm in 1.13**
