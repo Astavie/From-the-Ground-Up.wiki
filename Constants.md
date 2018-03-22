@@ -1,0 +1,54 @@
+# Constants
+
+FTGU allows the user to create constants for their custom technology. A constant is a list of items which can be given a name and used with a technology JSON using the prefix `#`. 
+
+## Constant JSON file
+
+To create a JSON file you **MUST** name it `_constants.json` or it will not work. FTGU follows a specific folder structure similar to that of vanilla advancements. In this case the `_constants.json` goes inside your domain folder. So for the structure of `domain:tab/tech` you would place the constants inside `domain:_constants.json`
+
+* domain/
+  * _constants.json
+  * tab/
+     * tech1.json
+     * tech2.json
+  * tab2/
+     * tech1.json
+     * tech2.json
+
+## Creation of a Constant
+
+```
+[
+  {
+    "ingredient": [
+      {
+        "item": "minecraft:stone_slab",
+	"data": 3
+      },
+      {
+        "item": "minecraft:stone_stairs"
+      },
+      {
+        "item": "minecraft:cobblestone_wall",
+	"data": 0
+      },
+	  {
+        "item": "minecraft:cobblestone_wall",
+	"data": 1
+      }
+    ],
+    "name": "cobble"
+  }
+]
+```
+## Usage
+
+You can use the constant in any JSON as long as it follows the folder structure.
+
+```
+{
+   "item": "#cobble"
+}
+```
+
+For a large constant file as a reference take a look [here](https://github.com/Astavie/From-the-Ground-Up/tree/1.12/src/main/resources/assets/ftgumod/technologies). **Don't get confused that my folder is inside technologies. Technologies is the domain for the mod. Your domain is here: `technologies/**domain**/tab/tech.json`**
