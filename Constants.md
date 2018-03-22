@@ -43,7 +43,7 @@ To create a JSON file you **MUST** name it `_constants.json` or it will not work
 ```
 ## Usage
 
-You can use the constant in any JSON as long as it follows the folder structure.
+You can use the constant in any JSON file as long as it follows the folder structure and is **of the same domain**.
 
 ```
 {
