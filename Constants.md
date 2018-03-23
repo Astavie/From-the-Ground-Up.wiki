@@ -45,7 +45,7 @@ To create a JSON file you **MUST** name it `_constants.json` or it will not work
 
 You can use the constant in any technology file as long it is inside the same domain folder.
 
-```
+```javascript
 {
    "item": "#cobble"
 }
