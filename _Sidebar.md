@@ -1,6 +1,6 @@
 [[Home]]
 
 1. Custom Technologies
-- [[CraftTweaker]]
-- [[JSON]]
+- [[CraftTweaker]] (1.10/1.11)
+- [[JSON]] (1.12+)
   - [[Constants]]
