@@ -1,4 +1,4 @@
-FTGU allows you to create custom technologies using [JSON files](http://json.org/). These files are also what vanilla minecraft uses for custom [advancements](https://minecraft.gamepedia.com/Advancements) and [loot tables](https://minecraft.gamepedia.com/Loot_table). Technology files are similar to advancement files, and uses some of the same mechanics.
+FTGU allows you to create custom technologies using [JSON files](http://json.org/). These files are also what vanilla Minecraft uses for custom [advancements](https://minecraft.gamepedia.com/Advancements) and [loot tables](https://minecraft.gamepedia.com/Loot_table). Technology files are similar to advancement files and uses some of the same mechanics.
 
 ### Folder Structure
 FTGU follows a strict folder structure, consisting of `domain`, `tree`, `name`. These come together to form the internal id of the technology: `domain:tree/name`.
