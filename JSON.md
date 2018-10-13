@@ -36,4 +36,4 @@ Some technologies are the beginning of a new technology tree. These technologies
  - It has no parent
  - Its parent is inside a different tree folder
 
-##### Continue: [Technology Files](Technologies)
+##### Continue: [[Technologies]]
