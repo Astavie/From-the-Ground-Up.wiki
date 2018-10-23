@@ -51,4 +51,4 @@ You can use the constant in any technology file as long it is inside the same do
 }
 ```
 
-For a large constant file as a reference take a look [here](https://github.com/Astavie/From-the-Ground-Up/tree/1.12/src/main/resources/assets/ftgumod/technologies). **In this case, _constants.json is inside the technologies folder. This is because inside mod .jar files domain and technologies are flipped. This will also become the norm in 1.13**
+For a large constant file as a reference take a look [here](https://github.com/Astavie/From-the-Ground-Up/tree/1.12/src/main/resources/assets/ftgumod/technologies). **In this case, _constants.json is inside the technologies folder. This is because inside mod .jar files domain and technologies are flipped. (This will also become the norm in 1.13.)**
