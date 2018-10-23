@@ -4,7 +4,7 @@ FTGU allows the user to create constants for their custom technologies. A consta
 
 ## Constant JSON file
 
-To create a JSON file you **MUST** name it `_constants.json` or it will not work. FTGU follows a specific folder structure similar to that of vanilla advancements. In this case the `_constants.json` goes inside your domain folder. So for the structure of `domain:tab/tech` you would place the constants inside `domain:_constants.json`
+To create the constants file you **MUST** name it `_constants.json` or it will not work. FTGU follows a specific folder structure similar to that of vanilla advancements. In this case, the `_constants.json` goes inside your domain folder. So for the structure of `domain:tab/tech` you would place the constants inside `domain:_constants.json`
 
 * domain/
   * _constants.json
@@ -51,4 +51,4 @@ You can use the constant in any technology file as long it is inside the same do
 }
 ```
 
-For a large constant file as a reference take a look [here](https://github.com/Astavie/From-the-Ground-Up/tree/1.12/src/main/resources/assets/ftgumod/technologies). **In this case _constants.json is inside the technologies folder. This is because inside mod .jar files domain and technologies are flipped. This will also become the norm in 1.13**
+For a large constant file as a reference take a look [here](https://github.com/Astavie/From-the-Ground-Up/tree/1.12/src/main/resources/assets/ftgumod/technologies). **In this case, _constants.json is inside the technologies folder. This is because inside mod .jar files domain and technologies are flipped. This will also become the norm in 1.13**
