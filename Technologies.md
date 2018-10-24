@@ -1,4 +1,4 @@
-##### Previous: [Setup](JSON)
+##### Previous: [Folder Structure](JSON)
 
 ---
 Technology files are similar to Minecraft advancement files. They have a display tag, can have requirements, and can even have rewards. Everything in the file is inside an object `{}`. These are the possible tags inside that object:
