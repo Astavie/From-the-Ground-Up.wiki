@@ -20,8 +20,8 @@ Technology files are similar to Minecraft advancement files. They have a display
 ```javascript
 {
     "display": {
-        x: 10,
-        y: 6
+        "x": 10,
+        "y": 6
     }
 }
 ```
