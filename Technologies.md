@@ -152,8 +152,8 @@ Example:
 {
     "unlock": [
         {
-            "type": "gamestages:stage"
-            "stage": "iron_age"
+            "type": "gamestages:stage",
+            "stage": "iron_age",
             "message": "You have now entered the Iron Age!"
         }
     ]
@@ -168,7 +168,7 @@ Example:
 {
     "unlock": [
         {
-            "type": "immersiveengineering:multiblock"
+            "type": "immersiveengineering:multiblock",
             "multiblock": "IE:CokeOven"
         }
     ]
