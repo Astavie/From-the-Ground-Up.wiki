@@ -160,7 +160,7 @@ Example:
 }
 ```
 
-### Immersive Engineering
+#### Immersive Engineering
 If you have [Immersive Engineering](https://minecraft.curseforge.com/projects/immersive-engineering) installed, technologies are able to lock the forming of multiblock structures. To do this, you add an unlock of type `immersiveengineering:multiblock`. Inside is also a `multiblock` tag.
 
 Example:
