@@ -1,7 +1,7 @@
 ##### Previous: [Setup](JSON)
 
 ---
-Technology files are similar to Minecraft advancement files. They have a display tag, can have requirements, and can even have rewards. Everything in the file in inside an object `{}`. These are the possible tags inside that object:
+Technology files are similar to Minecraft advancement files. They have a display tag, can have requirements, and can even have rewards. Everything in the file is inside an object `{}`. These are the possible tags inside that object:
 
 | **Name** | **Type** | **Description** |
 |-|-|-|
@@ -16,7 +16,7 @@ Technology files are similar to Minecraft advancement files. They have a display
 | `unlock` | Array `[]` | A list of items that can be crafted when the research is finished |
 | `rewards` | Object `{}` | A list of advancement rewards that are given when the research is finished |
 
-`display`, `criteria`, `requirements`, and `rewards` are directly taken from the [Advancement JSON Format](https://minecraft.gamepedia.com/Advancements#JSON_Format), with one difference: inside the `display` tag, you can set the x and y coordinates of a technology inside the research book. E.g.
+`display`, `criteria`, `requirements`, and `rewards` are directly taken from the [Advancement JSON Format](https://minecraft.gamepedia.com/Advancements#JSON_Format), with one difference: inside the `display` tag, you can set the x and y coordinates of a technology inside the research book, e.g.
 ```javascript
 {
     "display": {
@@ -136,6 +136,40 @@ Example:
         {
             "item": "minecraft:stained_glass",
             "data": 32767 // Wildcard value, all stained glass will be unlocked
+        }
+    ]
+}
+```
+
+### Mod Compatability
+#### Game Stages
+If you have [Game Stages](https://minecraft.curseforge.com/projects/game-stages) installed, technologies be unlocked by or unlock stages. Locking a technology until a stage is reached is easy: just add the `gamestage` tag, e.g. `{ "gamestage": "iron_age" }`
+
+To make a technology unlock a stage, you need to add an unlock of type `gamestages:stage`. Inside you have a `stage` tag (what stage is unlocked) and a `message` tag (what message is sent to the player). If `message` is missing, it will send the default Game Stage message.
+
+Example:
+```javascript
+{
+    "unlock": [
+        {
+            "type": "gamestages:stage"
+            "stage": "iron_age"
+            "message": "You have now entered the Iron Age!"
+        }
+    ]
+}
+```
+
+### Immersive Engineering
+If you have [Immersive Engineering](https://minecraft.curseforge.com/projects/immersive-engineering) installed, technologies are able to lock the forming of multiblock structures. To do this, you add an unlock of type `immersiveengineering:multiblock`. Inside is also a `multiblock` tag.
+
+Example:
+```javascript
+{
+    "unlock": [
+        {
+            "type": "immersiveengineering:multiblock"
+            "multiblock": "IE:CokeOven"
         }
     ]
 }
