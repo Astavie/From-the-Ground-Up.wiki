@@ -15,6 +15,7 @@ Technology files are similar to Minecraft advancement files. They have a display
 | `research` | Object `{}` | Contains the research recipe of the technology |
 | `unlock` | Array `[]` | A list of items that can be crafted when the research is finished |
 | `rewards` | Object `{}` | A list of advancement rewards that are given when the research is finished |
+
 `display`, `criteria`, `requirements`, and `rewards` are directly taken from the [Advancement JSON Format](https://minecraft.gamepedia.com/Advancements#JSON_Format), with one difference: inside the `display` tag, you can set the x and y coordinates of a technology inside the research book. E.g.
 ```javascript
 {
