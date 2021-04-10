@@ -59,7 +59,7 @@ Apart from the `type` tag, a match puzzle also contains a `pattern` and a `key` 
 
 The `pattern` tag is an array of strings, where each unique character is a different item. The pattern must be an array of 3 strings, and string needs to be 3 characters long. Each string is a row in the research table. A space can be used if a spot should contain no items.
 
-The `key` tag is an object that encodes what character belongs to what item. Each object inside can contain another three tags: `item`, `hint`, and `decipher`. `item` is an [Item](Items), `hint` is a text component containing the starting hint, and `decipher` is optional and contains the clearer hints when you inspect a block. `decipher` is an array of objects. Each object contains a `hint` and a `decipher`. The `decipher` is a [Block](Blocks).
+The `key` tag is an object that encodes what character belongs to what item. Each object inside can contain another three tags: `item`, `hint`, and `decipher`. `item` is an [Item](Items), `hint` is a text component containing the starting hint, and `decipher` is optional and contains the clearer hints when you inspect a block. `decipher` is an array of objects. Each object contains a `hint` and a `decipher`. The `decipher` is a [Location](https://minecraft.fandom.com/wiki/Template:Nbt_inherit/conditions/location/template).
 
 Example:
 ```javascript
