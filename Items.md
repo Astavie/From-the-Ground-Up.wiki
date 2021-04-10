@@ -91,7 +91,7 @@ Matches all items that are enchanted.
 
 ```javascript
 {
-    "type": "ftgumod:enchantment",
+    "type": "ftgumod:enchantment"
 }
 ```
 
