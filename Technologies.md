@@ -91,6 +91,12 @@ Example:
                 "hint": "Heat",
                 "decipher": [
                     {
+                        "hint": "Smelter",
+                        "decipher": {
+                            "block": "minecraft:coal_block"
+                        }
+                    },
+                    {
                         "hint": "Furnace",
                         "decipher": {
                             "block": "minecraft:furnace"
